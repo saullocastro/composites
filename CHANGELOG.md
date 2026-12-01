@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.10.6 (2026-11-28)
+## 0.10.7 (2026-12-01)
 
 ### Behaviour change: plane-stress invariants of `MatLamina` for any `laminaprop`
 
@@ -208,7 +208,7 @@
   `(offset/h)**2`, 1.6e10 at `offset/h = 1e4`, round-off noise near
   `1e12` from `offset/h = 1e5`, so it would reject valid laminates with a
   large offset depending on the platform, as `test_large_offset[chow]` of
-  pyfe3d did. The matrix about the mid-surface is the stored one for
+  structfea did. The matrix about the mid-surface is the stored one for
   `offset = 0`, is otherwise integrated from the plies with `z` from the
   mid-surface, giving the same result for any offset, and, without plies,
   is shifted back from the stored one, `B - e A`, `D - 2 e B + e^2 A`
@@ -342,6 +342,8 @@ unchanged, the compression load `N_o = -N_x`, positive in compression.
 
 ### Documentation
 
+- The mentions of pyfe3d are renamed to structfea, the new name of its
+  package and repository.
 - Pages on the laminate constitutive matrices of the CLPT, FSDT and TSDT, the
   thickness integrals for mass matrices, the conventions for defining a
   laminate, the choice of the transverse shear correction, saving and
